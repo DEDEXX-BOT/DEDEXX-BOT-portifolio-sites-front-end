@@ -1471,3 +1471,12 @@ textarea.campo-form {
   padding: 0 2rem 6rem;
   text-align: center;
 }
+
+/* Topo dos modelos mais compacto: sem o botão, sobrava um espaço vazio */
+.embed-braseiro header.hero,
+.embed-barbearia header.hero,
+.embed-clinica header.hero {
+  min-height: 62vh;
+  padding-top: 5rem;
+  padding-bottom: 4rem;
+}
