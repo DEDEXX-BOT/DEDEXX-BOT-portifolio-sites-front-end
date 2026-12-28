@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <!-- Codificação de caracteres: garante acentos e símbolos corretos (ç, ã, é, ✕) -->
+  <meta charset="utf-8">
+
+  <!-- Faz a página se ajustar à tela do celular (sem isso o mobile mostra tudo minúsculo).
+       viewport-fit=cover permite usar a tela inteira em celulares com "notch" -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+  <!-- Título da aba do navegador e resumo mostrado em buscadores como o Google -->
+  <title>Braseiro | Hamburgueria</title>
+
+  <!-- Cor da barra do navegador no celular, combinando com o fundo escuro -->
+  <meta name="theme-color" content="#06040a">
+
+  <!-- Ícone da aba (favicon) embutido no próprio arquivo; evita um erro 404 no console -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234f46e5'/%3E%3Ctext x='32' y='43' font-size='30' text-anchor='middle' fill='white' font-family='Arial' font-weight='700'%3EAM%3C/text%3E%3C/svg%3E">
+
+  <!-- Fontes do Google. preconnect "aquece" a conexão para carregar mais rápido.
+       Manrope e Inter são do portfólio; Playfair, Jost, Fraunces, Anton e DM Sans
+       são usadas só dentro dos 3 modelos de exemplo. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@600;700;800&family=Jost:wght@400;500;600&family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Anton&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- CSS: toda a aparência está no arquivo style.css -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="close-project-btn" href="index.html">✕ Voltar ao Portfólio</a>
+  <div class="embed-braseiro">
+      <header class="hero">
+        <div class="eyebrow">HAMBURGUERIA ARTESANAL · NA BRASA</div>
+        <h1>PÃO, CARNE<br>E <span>FOGO</span> DE VERDADE</h1>
+        <p>Hambúrgueres 100% artesanais, grelhados no carvão, com ingredientes locais.</p>
+        <a href="https://wa.me/5521965694646" target="_blank" rel="noopener noreferrer" class="btn-primaria">Fazer Pedido no WhatsApp</a>
+      </header>
+
+      <div class="grelha"></div>
+
+      <section>
+        <div class="emb-sobre">
+          <div>
+            <div class="numero">DESDE 2019</div>
+            <h2>Feito na brasa do jeito certo.</h2>
+          </div>
+          <div>
+            <p>Começamos em uma garagem com uma grelha e uma promessa: nada de congelado, nada de atalho. Cada hambúrguer é montado na hora, com pão local e carne moída na casa todos os dias.</p>
+          </div>
+        </div>
+      </section>
+
+      <div class="grelha"></div>
+
+      <section>
+        <h2 style="font-size: 2.5rem; text-align: center; margin-bottom: 2rem;">Cardápio em Destaque</h2>
+        <div class="cardapio">
+          <div class="item">
+            <div class="item-linha">
+              <h3>Braseiro Clássico</h3>
+              <span class="preco">R$ 28</span>
+            </div>
+            <p>Blend 180g grelhado na brasa, queijo prato, cebola caramelizada e molho da casa.</p>
+          </div>
+          <div class="item">
+            <div class="item-linha">
+              <h3>Duplo Bacon Defumado</h3>
+              <span class="preco">R$ 38</span>
+            </div>
+            <p>Dois smash de 120g, queijo cheddar, bacon crocante em dobro e molho barbecue.</p>
+          </div>
+          <div class="item">
+            <div class="item-linha">
+              <h3>Costela 8h</h3>
+              <span class="preco">R$ 34</span>
+            </div>
+            <p>Costela suína desfiada, defumada por 8 horas, coleslaw e molho barbecue.</p>
+          </div>
+        </div>
+      </section>
+    </div>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <!-- Codificação de caracteres: garante acentos e símbolos corretos (ç, ã, é, ✕) -->
+  <meta charset="utf-8">
+
+  <!-- Faz a página se ajustar à tela do celular (sem isso o mobile mostra tudo minúsculo).
+       viewport-fit=cover permite usar a tela inteira em celulares com "notch" -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+  <!-- Título da aba do navegador e resumo mostrado em buscadores como o Google -->
+  <title>Vida Ativa | Fisioterapia</title>
+
+  <!-- Cor da barra do navegador no celular, combinando com o fundo escuro -->
+  <meta name="theme-color" content="#06040a">
+
+  <!-- Ícone da aba (favicon) embutido no próprio arquivo; evita um erro 404 no console -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234f46e5'/%3E%3Ctext x='32' y='43' font-size='30' text-anchor='middle' fill='white' font-family='Arial' font-weight='700'%3EAM%3C/text%3E%3C/svg%3E">
+
+  <!-- Fontes do Google. preconnect "aquece" a conexão para carregar mais rápido.
+       Manrope e Inter são do portfólio; Playfair, Jost, Fraunces, Anton e DM Sans
+       são usadas só dentro dos 3 modelos de exemplo. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@600;700;800&family=Jost:wght@400;500;600&family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Anton&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- CSS: toda a aparência está no arquivo style.css -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="close-project-btn" href="index.html">✕ Voltar ao Portfólio</a>
+  <div class="embed-clinica" id="clinica-container">
+      <button type="button" class="tema-toggle" id="btnTemaClinica" aria-label="Alternar entre tema claro e escuro">🌓</button>
+      <header class="hero">
+        <div class="respiro"></div>
+        <div class="eyebrow">Fisioterapia &amp; Bem-estar</div>
+        <h1>Seu corpo pede cuidado.<br>A gente escuta.</h1>
+        <p>Tratamento personalizado para dor, recuperação e movimento — com acompanhamento próximo.</p>
+        <a href="https://wa.me/5521965694646" target="_blank" rel="noopener noreferrer" class="btn-primaria">Agendar Avaliação</a>
+      </header>
+
+      <section>
+        <div class="emb-sobre">
+          <div>
+            <h2 style="font-size:2rem; margin-bottom:1rem;">Cuidado individualizado</h2>
+            <p>Atendemos desde reabilitação pós-cirúrgica até prevenção de lesões, com acompanhamento dedicado.</p>
+          </div>
+          <div>
+            <p>Consultas sem pressa e planos ajustados constantemente de acordo com sua evolução.</p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2 style="font-size:2.2rem; text-align:center; margin-bottom:2rem;">Especialidades</h2>
+        <div class="servicos">
+          <div class="servico-card">
+            <div class="num">01</div>
+            <h3>Ortopédica</h3>
+            <p>Recuperação de lesões e dores articulares.</p>
+          </div>
+          <div class="servico-card">
+            <div class="num">02</div>
+            <h3>Pilates Clínico</h3>
+            <p>Fortalecimento e postura supervisionada.</p>
+          </div>
+          <div class="servico-card">
+            <div class="num">03</div>
+            <h3>RPG</h3>
+            <p>Reeducação postural global para dores crônicas.</p>
+          </div>
+        </div>
+      </section>
+    </div>
+  <script>
+    document.getElementById('btnTemaClinica').addEventListener('click', function () {
+      var c = document.getElementById('clinica-container');
+      c.setAttribute('data-theme', c.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
+    });
+  </script>
+</body>
+</html>
